@@ -40,7 +40,74 @@ margin-left:5px;
 background:#222;
 
 }
+.products{
+padding:60px;
+}
 
+.title{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+color:#333;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+position:relative;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.card h3{
+padding:10px;
+}
+
+.price{
+padding:0 10px;
+font-size:22px;
+font-weight:bold;
+color:#ff4081;
+}
+
+.card button{
+margin:10px;
+padding:10px;
+width:calc(100% - 20px);
+background:#ff4081;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+.sale{
+position:absolute;
+top:10px;
+left:10px;
+background:red;
+color:white;
+padding:5px 10px;
+border-radius:5px;
+font-size:12px;
+}
 *{
 margin:0;
 padding:0;
@@ -129,6 +196,8 @@ color:white;
 
 <div class="logo">
 Fashion Shop
+</div>
+
 <div class="menu">
 
 <a href="#">Home</a>
@@ -156,6 +225,46 @@ Fashion Shop
 <button>Shop Now</button>
 
 </div>
+<section class="products">
 
+<h2 class="title">Featured Products</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<span class="sale">30% OFF</span>
+<img src="https://picsum.photos/250/300?1">
+<h3>Party Dress</h3>
+<p class="price">$49</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<span class="sale">25% OFF</span>
+<img src="https://picsum.photos/250/300?2">
+<h3>Black Gown</h3>
+<p class="price">$89</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<span class="sale">40% OFF</span>
+<img src="https://picsum.photos/250/300?3">
+<h3>Wedding Dress</h3>
+<p class="price">$129</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<span class="sale">15% OFF</span>
+<img src="https://picsum.photos/250/300?4">
+<h3>Muslim Dress</h3>
+<p class="price">$69</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+
+</section>
 </body>
 </html>
